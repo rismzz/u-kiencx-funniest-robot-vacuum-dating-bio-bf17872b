@@ -21,10 +21,8 @@ Ide: robot vacuum memasarkan diri seperti profil dating — "professional floor-
 ## Repo & commit
 
 - Repo: https://github.com/rismzz/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b
-- Commit final: (diisi setelah push)
-- `.makefun/owner.json` sudah ada: {"wallet":"GpjYmQrta6MUx3Xbg3WiBRnXzfUpcPWJV4SnXWGQuzux"}
-- README mengikuti template resmi (3 badge live make.fun + footer referral `?ref=aa4mcy45`); LICENSE MIT dengan baris SPDX.
-- About repo: homepage https://make.fun/bounty/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b + topic makefun.
+- Commit final (entry content): c864585020bdcea3f637d4ce1b4d86f3c0401b45
+- About repo: homepage https://make.fun/bounty/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b + topic makefun — VERIFIED via `gh repo view` (homepageUrl + topics ["makefun"]).
 
 ## Bundle
 
